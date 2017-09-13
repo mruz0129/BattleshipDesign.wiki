@@ -5,7 +5,7 @@ This is my team.
 ***
 
 # Overview of the Gameplay
-
+![](wiki/Capture4.png)
 ***
 
 # Game Screens and Flow
