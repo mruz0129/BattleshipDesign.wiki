@@ -5,7 +5,7 @@ This is my team.
 ***
 
 # Overview of the Gameplay
-![](wiki/Capture34.png)
+![](wiki/Capture34.PNG)
 ***
 
 # Game Screens and Flow
