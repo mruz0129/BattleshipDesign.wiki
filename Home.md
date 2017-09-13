@@ -1,11 +1,13 @@
 # Team and Title Details
-This is my team.
-![](wiki/WP_Air_Mag-2560x1440_00000.jpg)
+This is the team that will be developing a game called Battleship for next couple of weeks.
 
+## Team members:
+1. Khaw Chee Horng
+2. Vikgramm Yagambra Raja
+3. Calvin Seling Lee
 ***
-
 # Overview of the Gameplay
-![](wiki/Capture34.PNG)
+
 ***
 
 # Game Screens and Flow
