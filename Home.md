@@ -13,7 +13,8 @@ Battleship is a turn-based strategy board game for two players. It is played on 
 ***
 
 # Game Screens and Flow
-
+Game Flow Diagram:
+![](wiki/gameflow.jpg)
 ***
 
 # User-Interface
