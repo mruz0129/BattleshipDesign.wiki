@@ -9,6 +9,7 @@ This is the team that will be developing a game called Battleship for next coupl
 ***
 # Overview of the Gameplay
 
+Battleship is a turn-based strategy board game for two players. It is played on a board which consists multiple ruled grids with holes that could hold plastic pegs to record the player’s guess. Each player will deploy his/her ships of lengths varying from 2 to 5 grids secretly on the board. Players will take turns to call ‘shots’ at the opponent’s ships. The main objective of the game is to destroy all of the opposing player’s ships. In the next few weeks, we will be developing a computer game based on this well-known board game. Our game will have a simple yet comprehensive visual style. On the other hand, we will also be including a retro audio style for this particular game to enhance the player experience.
 ***
 
 # Game Screens and Flow
