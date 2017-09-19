@@ -16,9 +16,9 @@ Battleship is a turn-based strategy board game for two players. It is played on 
 ## Game Flow Diagram:
 ![](wiki/gameflow.jpg)
 1) Enters game
-2)Choose to play with friend or random players. Able to change language and game format(Russian style or Classic Style).
+2) Choose to play with friend or random players. Able to change language and game format(Russian style or Classic Style).
 3) Play the game
-4)Once the game has ended user can chose to play again or quit.
+4) Once the game has ended user can chose to play again or quit.
 ## Enter game Screen:
 ![](wiki/Battleship_Design.PNG)
 ## Score
