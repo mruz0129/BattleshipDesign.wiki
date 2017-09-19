@@ -25,7 +25,7 @@ Battleship is a turn-based strategy board game for two players. It is played on 
 ![](wiki/Battleship_UI_2.PNG)
 The squares on the right of the right grid and the squares on the left of the left grid indicates the ships that have been hit(coloured red) and the ships that is remaining.
 ## End Game
-![](wiki/Battlesjip_UI_3.PNG)
+![](wiki/Battleship_UI_3.PNG)
 ***
 
 # User-Interface
