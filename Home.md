@@ -29,10 +29,10 @@ Once you have chosen your box to attack if there is a ship in that box then the 
 ## Lose or Win
 ![](wiki/Battleship_UI_3.PNG)
 Once all the ship has been destroyed either your side or the opponent side the image above will appear indicating if you won or lost.
-##Language
+## Language
 The language setting allows the user to chose his or her preferred language.
 ![](wiki/Battleship_UI_5.PNG)
-##Opponent
+## Opponent
 The images below allows the user to play against a friend or random players online. If the user chooses to play with a friends then the user have to send the link to his or her friend which will be provided.
 ![](wiki/Battleship_UI_4.PNG)
 ![](wiki/Battleship_UI_1.PNG)
