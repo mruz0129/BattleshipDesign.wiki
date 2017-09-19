@@ -18,7 +18,8 @@ Game Flow Diagram:
 ***
 
 # User-Interface
-
+## Starting of the Game
+![](wiki/Battleship_UI_1.PNG)
 ***
 
 # Gameplay
