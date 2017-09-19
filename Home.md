@@ -15,11 +15,17 @@ Battleship is a turn-based strategy board game for two players. It is played on 
 # Game Screens and Flow
 ## Game Flow Diagram:
 ![](wiki/gameflow.jpg)
+1) Enters game
+2)Choose to play with friend or random players. Able to change language and game format(Russian style or Classic Style).
+3) Play the game
+4)Once the game has ended user can chose to play again or quit.
 ## Enter game Screen:
 ![](wiki/Battleship_Design.PNG)
 ## Score
 ![](wiki/Battleship_UI_2.PNG)
 The squares on the right of the right grid and the squares on the left of the left grid indicates the ships that have been hit(coloured red) and the ships that is remaining.
+## End Game
+![](wiki/Battlesjip_UI_3.PNG)
 ***
 
 # User-Interface
@@ -33,7 +39,7 @@ Once you have chosen your box to attack if there is a ship in that box then the 
 ![](wiki/Battleship_UI_2.PNG)
 ## Lose or Win
 ![](wiki/Battleship_UI_3.PNG)
-Once all the ship has been destroyed either your side or the opponent side the image above will appear indicating if you won or lost.
+Once all the ship has been destroyed either your side or the opponent side the image above will appear indicating if you won or lost. Once the winner has been identified the user can choose to play again or quit.
 ## Language
 The language setting allows the user to chose his or her preferred language.
 ![](wiki/Battleship_UI_5.PNG)
