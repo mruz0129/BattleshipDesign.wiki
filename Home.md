@@ -13,14 +13,19 @@ Battleship is a turn-based strategy board game for two players. It is played on 
 ***
 
 # Game Screens and Flow
-Game Flow Diagram:
+## Game Flow Diagram:
 ![](wiki/gameflow.jpg)
+## Enter game Screen:
+![](wiki/Battleship_Design.PNG)
+## Score
+![](wiki/Battleship_UI_2.PNG)
+The squares on the right of the right grid and the squares on the left of the left grid indicates the ships that have been hit(coloured red) and the ships that is remaining.
 ***
 
 # User-Interface
 ## Starting of the Game
 ![](wiki/Battleship_UI_1.PNG)
-When the game is accessed the image above will pop up. The left grid is your map and the right is the opponent map. The highlighted or blue colored boxes or cubes are your ship and their sizes.
+When the game is accessed the image above will pop up. The left grid is your map and the right is the opponent map. The highlighted or blue colored boxes or cubes are your ship and their sizes. During this time the user can randomize the user ship placement or the user can choose it themselves.
 ## During Game
 Once an opponent is found the image below will appear indicating it is your turn to pick a box.
 ![](wiki/Battle_Design.PNG)
