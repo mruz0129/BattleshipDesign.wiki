@@ -13,6 +13,9 @@ List of obvious bugs found in the program
 ***
 All the codes were extensively commented. All the commenting were efficient and was easy to understand. I reckon after converting the code, teammates should go through the codes again and check them with the commenting as the reference so that the converted codes do the intended work. After converting the code, the code should be run to further find any possible errors during the build.
 
+Below is the example screenshot of the comment
+![](wiki/samplecomment.PNG)
+
 ## LIST OF POSSIBLE NEW FEATURES AND EXTENSION OF IDEAS
 ***
 1. Better visual of gameplay
