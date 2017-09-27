@@ -6,6 +6,7 @@ This is the team that will be developing a game called Battleship for next coupl
 1. Khaw Chee Horng
 2. Vikgramm Yagambra Raja
 3. Calvin Seling Lee
+4. Kaviventhan Ananthan
 ***
 # Overview of the Gameplay
 
