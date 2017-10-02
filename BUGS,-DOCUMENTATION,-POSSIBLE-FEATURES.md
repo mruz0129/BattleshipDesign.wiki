@@ -24,3 +24,5 @@ Below is the example screenshot of the comment
 4. Ai practice mode
 5. Customize ship visuals
 6. Timer and Sound Muting
+7. The ability to pause game and rematch after each match
+8. Opponent's remaining ship indicator
