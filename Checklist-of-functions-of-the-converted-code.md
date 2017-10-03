@@ -5,7 +5,7 @@
 * View the Scores
 * Quit the game
 ## The things that are not working on VB code
-* Save the score of the players
+* To be discovered
 
 ## The things that are working on C# code
 * Changing the difficulty
